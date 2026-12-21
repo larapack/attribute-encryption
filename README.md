@@ -1,3 +1,10 @@
+> [!NOTE]
+> **This project is archived.** 👋
+>
+> Laravel now does this out of the box with the [`encrypted` cast](https://laravel.com/docs/eloquent-mutators#encrypted-casting) (Laravel 8+). The code stays here, read-only, for anyone who wants to look back or fork it.
+>
+> A big thank you to everyone who used it, reported issues and contributed over the years. 💛
+
 # attribute-encryption
 Allows you to define what attributes in your eloquent model which should be encrypted and decrypted.
 
