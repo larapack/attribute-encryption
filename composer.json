@@ -1,15 +1,54 @@
 {
     "name": "larapack/attribute-encryption",
-    "description": "Allows you to define what attributes in your eloquent model which should be encrypted and decrypted.",
-    "keywords": ["package", "laravel", "larapack", "encryption", "decryption", "encrypt", "decrypt", "crypt", "attribute"],
+    "description": "Encrypt chosen Eloquent attributes on write and decrypt them on read (Laravel 6 – 8).",
+    "keywords": [
+        "laravel",
+        "eloquent",
+        "encryption",
+        "encrypt",
+        "decrypt",
+        "attribute",
+        "larapack"
+    ],
     "license": "MIT",
-    "type": "package",
+    "type": "library",
+    "homepage": "https://github.com/larapack/attribute-encryption",
+    "support": {
+        "issues": "https://github.com/larapack/attribute-encryption/issues",
+        "source": "https://github.com/larapack/attribute-encryption"
+    },
+    "authors": [
+        {
+            "name": "Mark Topper",
+            "email": "hi@webman.io"
+        }
+    ],
     "require": {
-        "larapack/attribute-manipulation": "1.*"
+        "php": "^7.2 || ^8.0",
+        "illuminate/database": "^6.0 || ^7.0 || ^8.0",
+        "illuminate/encryption": "^6.0 || ^7.0 || ^8.0",
+        "larapack/attribute-manipulation": "^1.1"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^4.0 || ^5.0 || ^6.0",
+        "phpunit/phpunit": "^8.5.21 || ^9.5.10"
     },
     "autoload": {
         "psr-4": {
-            "": "src/"
+            "Larapack\\AttributeEncryption\\": "src/"
         }
-    }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Larapack\\AttributeEncryption\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
 }
